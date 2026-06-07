@@ -9,7 +9,7 @@ See the usage with the --help option
 from docopt import docopt
 import logging
 from logging.handlers import RotatingFileHandler
-from pkg_resources import resource_filename, Requirement
+#from pkg_resources import resource_filename, Requirement
 
 from fixif.webserver.server import start
 
